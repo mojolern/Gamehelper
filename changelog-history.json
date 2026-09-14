@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "version": "1.5.10",
+      "published": "2026-09-14T08:28:36.5911443Z",
+      "changelog": [
+        "Port MordWraith GameHelper v1.5.10 Atlas, RunecraftHelper, LootValue, and controller map offset updates while preserving local fork patches."
+      ]
+    },
+    {
       "version": "1.5.7",
       "published": "2026-09-07T06:57:10.6135015Z",
       "changelog": [
